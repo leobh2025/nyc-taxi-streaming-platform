@@ -1,0 +1,10 @@
+kafka-python
+pandas
+pyarrow
+fastapi
+uvicorn
+duckdb
+pyspark==3.5.1
+pytest
+python-dotenv
+httpx
