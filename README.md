@@ -8,11 +8,11 @@ A solução simula eventos de corridas de táxi em tempo real, processa os event
 
 O objetivo principal deste projeto é demonstrar boas práticas de Engenharia de Dados e Engenharia de Software, incluindo ingestão streaming, arquitetura em camadas de Data Lake, processamento analítico, consumo via API e testes automatizados.
 
-
+# Visual da Arquitetura Proposta
 <p align="center">
   <img src="./images/arquitetura.png" alt="Arquitetura da Plataforma NYC Taxi Streaming" width="1000">
 </p>
----
+
 
 # Dataset
 
